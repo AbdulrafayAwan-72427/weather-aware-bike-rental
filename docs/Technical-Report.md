@@ -5,7 +5,7 @@
 **Group members**
 
 - Abdul Rafay Awan (SAP ID 72427)
-- Abdullah Ali Awan (SAP ID `____________________`)
+- Abdullah Ali Awan (SAP ID 72870)
 
 **Programme:** BS Artificial Intelligence, Semester 3  
 **Course:** Artificial Intelligence, Fall 2026  
