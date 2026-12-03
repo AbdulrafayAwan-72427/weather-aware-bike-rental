@@ -2,8 +2,11 @@
 
 ## Technical Report
 
-**Student:** Abdul Rafay Awan  
-**SAP ID:** 72427  
+**Group members**
+
+- Abdul Rafay Awan (SAP ID 72427)
+- Abdullah Ali Awan (SAP ID `____________________`)
+
 **Programme:** BS Artificial Intelligence, Semester 3  
 **Course:** Artificial Intelligence, Fall 2026  
 **Section:** AI 3-1  
@@ -128,7 +131,7 @@ Predictions remain decimal values during evaluation. The interface rounds the re
 
 ## 5. Constraints
 
-- Solo student project.
+- Two-member student group project.
 - Local CPU-based implementation without GPU requirements.
 - Basic Python and scikit-learn concepts should remain understandable.
 - A short implementation period followed by study and presentation preparation.
