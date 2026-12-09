@@ -1,4 +1,19 @@
-# Weather-Aware Bike Rental Demand Prediction
+<div align="center">
+
+# 🚲 Weather-Aware Bike Rental Demand Prediction
+
+### Hourly Seoul bike-rental demand from weather, calendar and operating information
+
+![Python](https://img.shields.io/badge/Python-2464A4&logo=python&logoColor=white?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E&logo=scikitlearn&logoColor=white?style=for-the-badge)
+![Flask](https://img.shields.io/badge/Flask-3.1-000000&logo=flask&logoColor=white?style=for-the-badge)
+[![License MIT](https://img.shields.io/badge/License-MIT-AC592E?style=for-the-badge)](LICENSE)
+
+</div>
+
+---
+
+![Prediction interface](docs/screenshots/prediction.png)
 
 Predict the **total number of bikes rented across Seoul's public bike-sharing
 system in one hour**, from the hour, calendar, weather, holiday, and
@@ -195,3 +210,16 @@ explicit authorization.
 
 ### Input validation
 ![Invalid humidity is rejected](docs/screenshots/validation.png)
+
+---
+
+## 📜 License
+
+This project is released under the **[MIT License](LICENSE)**.
+
+You are welcome to use, copy, modify and share this project — **but credit is
+required**: the copyright notice **"Copyright (c) 2026 Abdul Rafay Awan and Abdullah Ali Awan"** and the
+license notice must be included in all copies or substantial portions of the
+software. Please also link back to this repository when you build on it.
+
+The UCI dataset remains under its own CC BY 4.0 terms — credit UCI and the dataset creators for the data.
